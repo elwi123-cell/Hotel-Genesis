@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Hotel Genesis flower mark">
+<rect width="120" height="120" rx="24" fill="#8d3d6a"/>
+<g fill="#fff" transform="translate(60 60)">
+<ellipse rx="14" ry="34" transform="translate(0 -24)"/>
+<ellipse rx="14" ry="34" transform="rotate(72) translate(0 -24)"/>
+<ellipse rx="14" ry="34" transform="rotate(144) translate(0 -24)"/>
+<ellipse rx="14" ry="34" transform="rotate(216) translate(0 -24)"/>
+<ellipse rx="14" ry="34" transform="rotate(288) translate(0 -24)"/>
+<circle r="13" fill="#e7bd75"/>
+</g></svg>
